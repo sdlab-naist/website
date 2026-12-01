@@ -50,7 +50,9 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- 'Postdoctoral Researcher'
+- 'Full-Time Staff'
+
+weight: 100
 ---
 
 I am a Post Doctoral Researcher at Nara Institute of Science and Technology (NAIST). I received my Ph.D. in Computer Science from the University of Salerno, Italy, under the supervision of Fabio Palomba and Gemma Catolino.
