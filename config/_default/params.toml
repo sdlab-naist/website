@@ -228,23 +228,8 @@ plugins_js  = []
 ## Maps
 ############################
 [map]
-  # To show your address on a map in the Contact widget, enter your latitude and longitude (above)
-  # and choose a map provider below.
-  #
-  # To use Google Maps, set `engine` to 1 and enter your API key that can be obtained here:
-  #   https://developers.google.com/maps/documentation/javascript/get-api-key
-  # To use OpenStreetMap tiles, set `engine` to 2.
-  # To use OpenStreetMap on a high traffic site, set `engine` to 3 and enter your API key that can be obtained here:
-  #   https://www.mapbox.com/studio/account/tokens
-  #
-  # Map provider:
-  #   0: No map
-  #   1: Google Maps
-  #   2: OpenStreetMap (Mapnik)
-  #   3: OpenStreetMap (Mapbox)
-  provider = "mapnik"
-  api_key = ""
-  zoom = 15
+  # lab-contact embeds OpenStreetMap directly. Disable Wowchemy's legacy tile layer.
+  provider = ""
 
 ############################
 ## Marketing

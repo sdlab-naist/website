@@ -1,0 +1,21 @@
+<div class="row wg-contact">
+  <div class="section-heading col-12 col-lg-4 mb-3 mb-lg-0">
+    <h1 class="mb-0">{{ .page.Title }}</h1>
+  </div>
+  {{ partial "widgets/contact.html" . }}
+
+  {{ with site.Params.coordinates }}
+    {{ $lat := float .latitude }}
+    {{ $lon := float .longitude }}
+    {{ $bounds := printf "%.6f,%.6f,%.6f,%.6f" (sub $lon 0.012) (sub $lat 0.005) (add $lon 0.012) (add $lat 0.005) }}
+    {{ $ja := eq site.Language.Lang "ja" }}
+    <div class="col-12 col-lg-8 ml-auto">
+      <iframe class="d-block w-100 border-0 mb-2" height="350" loading="lazy"
+        title="{{ if $ja }}研究室周辺の地図{{ else }}Map of the laboratory area{{ end }}"
+        src="https://www.openstreetmap.org/export/embed.html?bbox={{ $bounds }}&amp;layer=mapnik&amp;marker={{ .latitude }},{{ .longitude }}"></iframe>
+      <a href="https://www.openstreetmap.org/?mlat={{ .latitude }}&amp;mlon={{ .longitude }}#map=16/{{ .latitude }}/{{ .longitude }}">
+        {{ if $ja }}OpenStreetMapで大きな地図を表示{{ else }}View a larger map on OpenStreetMap{{ end }}
+      </a>
+    </div>
+  {{ end }}
+</div>
